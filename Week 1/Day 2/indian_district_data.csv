@@ -1,0 +1,21 @@
+Student_ID,Name,Gender,Age,State,City,Course,Year,Marks,Attendance,Placement_Status
+S001,Arjun,Karnataka,20,Bengaluru,Computer Science,2,82,91,Placed
+S002,Priya,Tamil Nadu,21,Chennai,Information Technology,3,88,95,Placed
+S003,Rahul,Telangana,20,Hyderabad,Artificial Intelligence,2,76,87,Not Placed
+S004,Ananya,Andhra Pradesh,21,Vijayawada,Data Science,3,91,96,Placed
+S005,Vikram,Karnataka,22,Mysuru,Cyber Security,4,79,89,Placed
+S006,Sneha,Kerala,20,Kochi,Computer Science,2,85,93,Placed
+S007,Kiran,Telangana,21,Warangal,Information Technology,3,72,81,Not Placed
+S008,Meena,Tamil Nadu,22,Coimbatore,Data Science,4,94,97,Placed
+S009,Rohit,Andhra Pradesh,20,Visakhapatnam,Artificial Intelligence,2,68,78,Not Placed
+S010,Kavya,Karnataka,21,Bengaluru,Cyber Security,3,89,92,Placed
+S011,Manoj,Kerala,22,Thiruvananthapuram,Computer Science,4,74,84,Not Placed
+S012,Asha,Tamil Nadu,20,Madurai,Information Technology,2,81,90,Placed
+S013,Harish,Telangana,22,Hyderabad,Data Science,4,87,94,Placed
+S014,Divya,Andhra Pradesh,21,Guntur,Artificial Intelligence,3,92,96,Placed
+S015,Ajay,Karnataka,20,Mangaluru,Computer Science,2,77,86,Not Placed
+S016,Pooja,Kerala,21,Kozhikode,Cyber Security,3,84,91,Placed
+S017,Suresh,Tamil Nadu,22,Salem,Information Technology,4,73,80,Not Placed
+S018,Neha,Andhra Pradesh,20,Tirupati,Data Science,2,90,95,Placed
+S019,Varun,Telangana,21,Karimnagar,Artificial Intelligence,3,78,88,Not Placed
+S020,Isha,Karnataka,22,Bengaluru,Computer Science,4,96,98,Placed
