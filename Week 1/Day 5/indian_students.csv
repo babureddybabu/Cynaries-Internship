@@ -1,0 +1,21 @@
+Student_ID,Name,Age,Gender,State,Marks,Attendance,Study_Hours
+S001,Aarav,20,Male,Karnataka,85,92,4
+S002,Ananya,21,Female,Tamil Nadu,91,95,5
+S003,Rohan,19,Male,Kerala,76,88,3
+S004,Priya,20,Female,Karnataka,89,91,4
+S005,Arjun,22,Male,Maharashtra,67,78,2
+S006,Sneha,21,Female,Andhra Pradesh,94,97,6
+S007,Vikram,20,Male,Telangana,72,84,3
+S008,Meera,19,Female,Kerala,88,90,4
+S009,Karan,22,Male,Delhi,63,75,2
+S010,Diya,20,Female,Karnataka,96,98,6
+S011,Rahul,21,Male,Tamil Nadu,81,89,4
+S012,Kavya,20,Female,Maharashtra,87,93,5
+S013,Aditya,19,Male,Telangana,74,82,3
+S014,Isha,21,Female,Delhi,92,96,5
+S015,Manoj,22,Male,Andhra Pradesh,69,79,2
+S016,Pooja,20,Female,Karnataka,84,90,4
+S017,Surya,21,Male,Kerala,78,86,3
+S018,Nisha,19,Female,Tamil Nadu,90,94,5
+S019,Akash,22,Male,Maharashtra,71,80,3
+S020,Neha,20,Female,Telangana,95,97,6
