@@ -1,4 +1,4 @@
-# Day 5 - Handling Imbalanced Data using SMOTE
+# Day 3- Handling Imbalanced Data using SMOTE
 
 ## Objective
 
