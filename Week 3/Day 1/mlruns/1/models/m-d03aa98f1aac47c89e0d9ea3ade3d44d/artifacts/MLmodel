@@ -1,0 +1,24 @@
+artifact_path: file:///C:/Users/seenu/OneDrive/Pictures/Documents/Desktop/Cynaries
+  Internship/Week 3/Day 1/mlruns/1/models/m-d03aa98f1aac47c89e0d9ea3ade3d44d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.10.11
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.15.1
+model_id: m-d03aa98f1aac47c89e0d9ea3ade3d44d
+model_size_bytes: 9119
+model_uuid: m-d03aa98f1aac47c89e0d9ea3ade3d44d
+prompts: null
+run_id: fd15e0c1d2114db886bcaf91af40f992
+utc_time_created: '2026-08-22 12:46:55.233580'
